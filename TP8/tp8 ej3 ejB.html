@@ -1,0 +1,30 @@
+<html>
+
+    <body>
+    
+        <script type="text/javascript">
+
+            var datosP= [
+
+            ["Juan", "Perez", "Soltero", 44, "01/01/1980", 12345678],
+            ["Maria", "Rodrigez", "Casada", 33, "02/02/1990", 87654321],
+            ["Luis", "Bargas", "Divorciado", 25, "03/03/2000", 11223344]
+
+            ];
+
+            for (let cont = 0; cont < datosP.length; cont++) {
+                
+                document.write("<br> Persona" + (cont+1) + "<br><br>");
+                document.write("Nombre: " + datosP[cont][0] + "<br>");
+                document.write("Apellido: " + datosP[cont][1] + "<br>");
+                document.write("Estado civil: " + datosP[cont][2] + "<br>");
+                document.write("Edad: " + datosP[cont][3] + "<br>");
+                document.write("Fecha de nacimiento: " + datosP[cont][4] + "<br>");
+                document.write("DNI: " + datosP[cont][5] + "<br>");
+            }
+
+        </script>
+
+    </body>
+
+</html>

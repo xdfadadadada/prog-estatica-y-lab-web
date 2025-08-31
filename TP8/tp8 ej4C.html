@@ -1,0 +1,62 @@
+<html>
+
+    <body>
+    
+        <script type="text/javascript">
+
+            datosP= pedirDatos();
+
+
+            function pedirDatos() {
+
+                var datosP= [];
+    
+                var cantP= prompt("¿Cuantas personas son?");
+
+                for (let cont = 0; cont < cantP; cont++) {
+                
+                    var nombre= prompt("Ingrese su nombre:");
+                    var apellido= prompt("Ingrese su apellido:");
+                    var estadoCivil= prompt("Ingrese su estado civil:");
+                    var edad = prompt("Ingrese su edad:");
+                    var fechaNacimiento= prompt("Ingrese su fecha de nacimiento:");
+                    var dni= prompt("Ingrese su DNI:");
+             
+                    datosP.push([nombre, apellido, estadoCivil, edad, fechaNacimiento, dni]);
+                }
+
+                return datosP;
+
+            }
+
+            var si_no= prompt("¿Desea recibir los datos?");
+
+            if (si_no == "si") {
+                
+                for (let cont2 = 0; cont2 < datosP.length; cont2++) {
+                
+                    document.write("Persona N°" + (cont2+1) + "<br>");
+                    document.write("Nombre: " + datosP[cont2][0] + "<br>");
+                    document.write("apellido: " + datosP[cont2][1] + "<br>");
+                    document.write("Estado civil: " + datosP[cont2][2] + "<br>");
+                    document.write("Edad: " + datosP[cont2][3] + "<br>");
+                    document.write("Fecha de nacimiento: " + datosP[cont2][4] + "<br>");
+                    document.write("DNI: " + datosP[cont2][5] + "<br><br>");
+
+                    document.write("Sus datos han sido impresos");
+                    
+                }
+
+            } 
+            
+            else {
+
+                document.write("Sus datos no han sido impresos :vVvvVVv");
+
+            }
+
+        </script>
+
+    </body>
+
+</html>

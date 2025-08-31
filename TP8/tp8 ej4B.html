@@ -1,0 +1,56 @@
+<html>
+
+    <body>
+    
+        <script type="text/javascript">
+
+            datosC= datos();
+            producto= cuenta(datosC);
+
+            function datos () {
+
+                var datosC= [];
+                
+                var n1= parseFloat(prompt("Ingrese el primer numero <br>"));
+                var n2= parseFloat(prompt("Ingrese el segundo numero <br>"));
+                var n3= parseInt(prompt("Ingrese el tipo de operacion... suma(1), resta(2), multimplicacion(3) o division(4) <br>"));
+
+                datosC.push(n1, n2, n3);
+
+                return datosC;
+
+            }
+
+            function cuenta (datos){ 
+
+                switch (datos[2]) {
+
+                    case 1:
+                    var producto= datos[0] + datos[1];      
+                    break;
+
+                    case 2:
+                    var producto= datos[0] - datos[1];      
+                    break;
+
+                    case 3:
+                    var producto= datos[0] * datos[1];      
+                    break;
+
+                    case 4:
+                    var producto= datos[0] / datos[1];      
+                    break;
+                
+                }
+
+                return producto;
+
+            }
+
+            document.write("El resultado de la cuenta es: " + producto);
+
+        </script>
+    
+    </body>
+
+</html>
